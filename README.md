@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou a Evelyn 👋
 
-<!--
-**EvyMylena/EvyMylena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora no Brasil, com interesse em **processamento de linguagem natural (NLP)**, **Python** e **IA aplicada**.
 
-Here are some ideas to get you started:
+- 🔭 Trabalho atualmente no [CESAR](https://www.cesar.org.br)
+- 🤝 Contribuindo com projetos open source de NLP e documentação em português
+- 💬 Me pergunte sobre: chatbots, análise de sentimentos, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+Python · Java · Dart/Flutter · NLP · Machine Learning · Git
+
+## 📌 Projetos em destaque
+
+- **[Smart-Chat](https://github.com/EvyMylena/Smart-Chat)**: chatbot inteligente com técnicas de NLP e recuperação de texto
+- **[MiniCurso-SEMSIS](https://github.com/EvyMylena/MiniCurso-SEMSIS)**: introdução prática à análise de sentimentos em Python
