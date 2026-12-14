@@ -12,5 +12,5 @@ Python · Java · Dart/Flutter · NLP · Machine Learning · Git
 
 ## 📌 Projetos em destaque
 
-- **[Smart-Chat]((https://github.com/EvyMylena/Chabot-BSI))**: chatbot inteligente com técnicas de NLP e recuperação de texto
+- **[Smart-Chat](https://github.com/EvyMylena/Chabot-BSI)**: chatbot inteligente com técnicas de NLP e recuperação de texto
 - **[MiniCurso-SEMSIS](https://github.com/EvyMylena/MiniCurso-SEMSIS)**: introdução prática à análise de sentimentos em Python
